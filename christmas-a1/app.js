@@ -17,7 +17,7 @@ function tile(t){
 function home(){
  let n=next()
  root.innerHTML=`<section class="hero"><div><div class="eyebrow">A1　 /　 ENGLISH FILE　 /　 UNITS 1–3</div><h1>Christmas <br><i>in London</i></h1><p>Repaso de Navidad en 12 sesiones</p><a class="btn gold" href="${n?'#task-'+n.id:'#progress'}">${!n?'Ver mi progreso':count()||Object.keys(saved).length?'Continuar':'Empezar el día 1'}　→</a></div></section>
- <div class="intro"><div><h2>Tu calendario</h2><p>Elige un día o practica por destreza. Puedes volver cuando quieras.</p></div><div class="prog"><strong>${count()} de ${tasks.length} actividades</strong>${meter(count(),tasks.length)}</div></div>
+ <div class="intro"><div><h2>Tu calendario</h2><p>Elige un día o practica por destreza. Puedes volver cuando quieras.</p></div><div class="prog"><a class="qr" href="Christmas_in_London_A1_QR.png" target="_blank" rel="noopener" aria-label="Abrir QR para compartir"><img src="Christmas_in_London_A1_QR.png" alt=""> QR para clase</a><strong>${count()} de ${tasks.length} actividades</strong>${meter(count(),tasks.length)}</div></div>
  <div class="tabs">${['Todo',V,G,L,R,S,W].map((k,i)=>`<button data-filter="${k}" aria-pressed="${!i}">${k}</button>`).join('')}</div>
  <div id="grid"></div><p class="hint">${storageOK?'El progreso se guarda en este navegador. No necesitas cuenta.':'El navegador no permite guardar el progreso. Podrás practicar durante esta sesión.'}</p>`
  function cards(k){
@@ -142,7 +142,8 @@ function render(){
  else if(route==='listening')root.innerHTML=basic('Listening','Escucha a tu ritmo. Elige la velocidad y comprueba las soluciones al final de cada ejercicio.')+tasks.filter(t=>t.kind===L).map(tile).join('')
  else if(route==='progress'){
  let todo=tasks.filter(t=>done(t)&&t.last<t.qs.length)
- root.innerHTML=basic('Mi progreso',count()+' de '+tasks.length+' actividades completadas. Se muestra tu mejor resultado en este navegador. Las actividades de expresión se autoevalúan.')+meter(count(),tasks.length)+(todo.length?'<h2>Para repasar</h2>'+todo.map(tile).join(''):'')+days.map((d,i)=>'<h3>Día '+(i+1)+' · '+d.name+'</h3>'+d.list.map(tile).join('')).join('')
+ root.innerHTML=basic('Mi progreso',count()+' de '+tasks.length+' actividades completadas. Se muestra tu mejor resultado en este navegador. Las actividades de expresión se autoevalúan.')+meter(count(),tasks.length)+(todo.length?'<h2>Para repasar</h2>'+todo.map(tile).join(''):'')+days.map((d,i)=>'<h3>Día '+(i+1)+' · '+d.name+'</h3>'+d.list.map(tile).join('')).join('')+'<details><summary>Reiniciar el repaso</summary><p>Se borrarán las respuestas, las notas y los borradores guardados en este navegador.</p><button id="restart">Borrar mi progreso y empezar de nuevo</button></details>'
+ $('#restart').onclick=()=>{if(confirm('¿Borrar todo tu progreso de Christmas in London en este navegador?')){saved={};save();location.hash='home'}}
  }
  else if(route==='words')words()
  else home()
