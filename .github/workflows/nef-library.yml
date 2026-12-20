@@ -1,0 +1,29 @@
+name: Publish standalone NEF library
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'migration/nef-library.tar.gz'
+      - 'migration/nef-media-manifest.json'
+      - '.github/workflows/nef-library.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nef-library-migration
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Materialise and verify standalone pages and media
+        run: python3 migration/snapshot-nef.py
+      - name: Commit only validated public learning materials
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add nef-library
+          git diff --cached --quiet && exit 0
+          git commit -m 'Publish verified standalone A1 NEF library'
+          git push origin HEAD:main
