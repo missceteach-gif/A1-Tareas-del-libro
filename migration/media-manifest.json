@@ -1,0 +1,297 @@
+[
+  {
+    "path": "audio/a2-02-third-person-singular.mp3",
+    "sha256": "09d9dc4e0a90c146d0541c3634c5670640c5e66b2dfef086a68f0ab04abb40f2",
+    "size": 3386316
+  },
+  {
+    "path": "audio/a2-03-present-simple.mp3",
+    "sha256": "3592f61a165e45e6b671e196b3fd3c1f3aee1a3eb11f0352b99e98cfd06b7bed",
+    "size": 3549321
+  },
+  {
+    "path": "audio/a2-04-present-continuous.mp3",
+    "sha256": "3a23e1d591cae41c7c3ed7c0113b9f996fc81aad3bdc32d6261f7662dc3aef49",
+    "size": 2860733
+  },
+  {
+    "path": "audio/a2-05-clothes.mp3",
+    "sha256": "6261b4a649909ec7ac6a4b741a16b4c93cb054caaf6620deece54c8bc2de2c6f",
+    "size": 3956818
+  },
+  {
+    "path": "audio/a2-06-going-shopping.mp3",
+    "sha256": "3145051f61c42cffe8e1b0c372ed26245f473b2dbaeaa9c8e46e61b63aa13105",
+    "size": 1388085
+  },
+  {
+    "path": "audio/a2-07-daily-routines.mp3",
+    "sha256": "ada430b130c4c0b69f4e137c2e5905dd82573da7ccb0082f533c47fc4a92e121",
+    "size": 1629239
+  },
+  {
+    "path": "audio/a2-08-managing-emotions.mp3",
+    "sha256": "0de9dd6ea7d7faeb93316610dba7ef8e144bac72a6c6f698852e09e3bd32563c",
+    "size": 3434369
+  },
+  {
+    "path": "audio/a2-09-travelling-abroad.mp3",
+    "sha256": "21c3c0f3781c305442c3fba3c0bdbcaae84a21b0f67f6c1009aa3a0a758af7b9",
+    "size": 2543592
+  },
+  {
+    "path": "audio/a2-10-trains-and-travel.mp3",
+    "sha256": "676929c87f33c955d7abd8f18504a20ca14b2e341eb444b271b89414dcb4495c",
+    "size": 2477706
+  },
+  {
+    "path": "audio/a2-11-tour-of-london.mp3",
+    "sha256": "9283cbb03f1485a9b5c02e902586280d64ddbafefc0e8516f6ed75882b639774",
+    "size": 2636166
+  },
+  {
+    "path": "audio/a2-12-was-were.mp3",
+    "sha256": "1897c272b6c27d1d0d00a68cc4121542e9a0749b9f2489a88ec0943cce37a226",
+    "size": 3929233
+  },
+  {
+    "path": "audio/a2-13-irregular-past.mp3",
+    "sha256": "12b5451154418de0e3d166c4f677c2c8017bceda6c6433f54a94864e287cc562",
+    "size": 2205218
+  },
+  {
+    "path": "audio/a2-14-connectors-weather.mp3",
+    "sha256": "ccd19e5d6ff3801f82bc5d200752603c6b1815b463022b54be3fdeff995c7a69",
+    "size": 4040142
+  },
+  {
+    "path": "audio/a2-15-ed-pronunciation.mp3",
+    "sha256": "6842fc20d6cd829da90feb4a21eb1e6939b8f11cd72694a3da1ef8b62b7d8a36",
+    "size": 1304031
+  },
+  {
+    "path": "audio/a2-16-hotel-problems.mp3",
+    "sha256": "0794387eaea1175c08337810d86e7d66feeca874da40fe8fbacc49dd1579339f",
+    "size": 2087864
+  },
+  {
+    "path": "audio/a2-17-plastic-money.mp3",
+    "sha256": "3fa9a470eaf54ee168a33babdb3164a4df6dc2ee635b8e54e4fb4ea432c77265",
+    "size": 1854289
+  },
+  {
+    "path": "audio/a2-18-adverbs-of-time.mp3",
+    "sha256": "821ea36029746cd4506650fcdbec28e0fb01f09e1e895150b10280be08eea05a",
+    "size": 2783923
+  },
+  {
+    "path": "audio/a2-19-much-many.mp3",
+    "sha256": "18e9981ff72c17757a1bb697316960e0faed7cca096a2b04c5d3b769ebc65c82",
+    "size": 2211570
+  },
+  {
+    "path": "audio/a2-20-too-few-enough.mp3",
+    "sha256": "7127be556dcf92322eb9da9fec404ab1e6225006cebe0925a485f2fbe0849b73",
+    "size": 2186679
+  },
+  {
+    "path": "audio/a2-21-restaurant-problems.mp3",
+    "sha256": "27d966c08ac211efc1767067ab49b7facff31a5a36a6c88c95eda00345f52f4c",
+    "size": 1247973
+  },
+  {
+    "path": "audio/at-the-library.mp3",
+    "sha256": "1afd27a7a74fe5f559222970e4f0ed08c02a4927236b09b6ad444a0b29f40e12",
+    "size": 1119265
+  },
+  {
+    "path": "audio/band-auditions.mp3",
+    "sha256": "31c0089e2ae8b3104be4f9fd092cf0804aad15c2176d022cc518f306c6ba12d6",
+    "size": 2132573
+  },
+  {
+    "path": "audio/body-parts-1.mp3",
+    "sha256": "f187c6015f6b2fc0c05ad6f71b73dff63c29b21da6152890c6ee1dc8540c1e87",
+    "size": 1683153
+  },
+  {
+    "path": "audio/body-parts-2.mp3",
+    "sha256": "8c41b3f451fe8c02b4880639443992af222b944bb23a98b280d2e81061750b3a",
+    "size": 2403297
+  },
+  {
+    "path": "audio/clothes-track-1.mp3",
+    "sha256": "695510e3b552bc69ac8f44c51857a3cf99308e838703aef24a972e1dc5305803",
+    "size": 1650968
+  },
+  {
+    "path": "audio/clothes-track-2.mp3",
+    "sha256": "43f9a0752c9ec2aeeb8166a788d83fc2a42d93992cd683d2534df95b9b8ed9b6",
+    "size": 2083138
+  },
+  {
+    "path": "audio/countries-1.mp3",
+    "sha256": "3164d5208a19bb174dca353744a882404092e9b50772bac77a2704b2d34dbb55",
+    "size": 1635085
+  },
+  {
+    "path": "audio/countries-2.mp3",
+    "sha256": "9cd760bb5450f28541bd3776d90ccbc0e3272e2e7d81153d97146fed25826640",
+    "size": 2050954
+  },
+  {
+    "path": "audio/daily-routine.mp3",
+    "sha256": "ada430b130c4c0b69f4e137c2e5905dd82573da7ccb0082f533c47fc4a92e121",
+    "size": 1629239
+  },
+  {
+    "path": "audio/directions-pe4.mp3",
+    "sha256": "a3450a85caf6b9618788a78633688825df473d2852ac9c34b623a05d6c167d52",
+    "size": 1983782
+  },
+  {
+    "path": "audio/family-members.mp3",
+    "sha256": "d208b7082de8d6d6acb2885187c91db2659b38b2a22aa95042c3cb1e6bd9c2b6",
+    "size": 650278
+  },
+  {
+    "path": "audio/first-day-school.mp3",
+    "sha256": "49f95d79ea91a89ab1ac00a8a8445fb9aa8a9020bfdc4b4e18814179c0183a21",
+    "size": 860318
+  },
+  {
+    "path": "audio/food-drinks-9ab.mp3",
+    "sha256": "34f933e7c0786ce5c85df05ca918a2caed2f7c78b72e6837e25a86b458e168ec",
+    "size": 2257023
+  },
+  {
+    "path": "audio/getting-id-card.mp3",
+    "sha256": "3cac12d191f2da2fa7255156144a0dbfc36c3d8b42e148e9bca290ebb8096259",
+    "size": 2446584
+  },
+  {
+    "path": "audio/going-to.mp3",
+    "sha256": "e2566ab99e6dbb444ae102e98dd76063e11b33a315d27e73ddf5d254e6daf828",
+    "size": 2908066
+  },
+  {
+    "path": "audio/hobbies-1.mp3",
+    "sha256": "53e2f57a071070907c14aebb4d7f0a70dfde9e3406e4e6884c482e0e111cd018",
+    "size": 1603365
+  },
+  {
+    "path": "audio/hobbies-2.mp3",
+    "sha256": "7f5e904ccbf7c14ec32724b2bdf7ebcf24b695a07545ff6e956e8c347d68b194",
+    "size": 1763026
+  },
+  {
+    "path": "audio/hobbies-3.mp3",
+    "sha256": "4578281d382b83e1309aefd16baa1ac93bbe21b5c05507857dd5c2f32cd64dab",
+    "size": 1955287
+  },
+  {
+    "path": "audio/house-rooms-8bc.mp3",
+    "sha256": "d042c25e2a475aac776e81e33749d6f35e50c7d3e520eea976fbbe775aff726f",
+    "size": 1742630
+  },
+  {
+    "path": "audio/interview-swimmer.mp3",
+    "sha256": "706852a0d4244a115947389f4b0648a5ceb10168404683dd9a523d92890ff04d",
+    "size": 1702251
+  },
+  {
+    "path": "audio/introducing-a-friend.mp3",
+    "sha256": "a65642df27497642deb4c958663bbdeb136a69ef8abbd8a5b2866f4f3512a732",
+    "size": 875332
+  },
+  {
+    "path": "audio/inviting-to-cinema.mp3",
+    "sha256": "67d40d8c924c33d0a30366f8567577e577078ed61a5bf2544c5b9f9c6d21ebc4",
+    "size": 1564236
+  },
+  {
+    "path": "audio/months.mp3",
+    "sha256": "39e1a6f8e84c2edb0c4f184db5df9b64d7cdd5ff1b851da4591353c1cd9bb8d6",
+    "size": 1932268
+  },
+  {
+    "path": "audio/online-safety.mp3",
+    "sha256": "9609ef406a3637d4329a69b58bf036ad6260e805a9bce65dd2a7a003cc5ed325",
+    "size": 3149785
+  },
+  {
+    "path": "audio/ordering-food-cafe.mp3",
+    "sha256": "71784e1073d3bc562d2e97338aefa0fa5e0338767d69236a16562cc4f9f33c19",
+    "size": 1378694
+  },
+  {
+    "path": "audio/ordinals.mp3",
+    "sha256": "097bb91d416b3d30b8ad8ca3504373f5387b7e6f45ac884f42ca0e8daf302a92",
+    "size": 1836973
+  },
+  {
+    "path": "audio/past-holidays.mp3",
+    "sha256": "4a71d5742a9491fe00dfdab35810252f42c940ec30b227bae4ca1b8e2b2ad921",
+    "size": 2508216
+  },
+  {
+    "path": "audio/spelling-colours.mp3",
+    "sha256": "017030a06ddfcfff90c0d46dc61cce7337c245824990664fc5d078ca83ef1206",
+    "size": 2450750
+  },
+  {
+    "path": "audio/spelling-names.mp3",
+    "sha256": "ca2914a058d1b115359792c6d0e73ac35e94d63ebe2999103f1ddb85d351c9dd",
+    "size": 799426
+  },
+  {
+    "path": "audio/study-tips.mp3",
+    "sha256": "d3a2c5888ba17f4f6c0ef3ace033d1272cccfeb225c04439d008be8d6b2d1936",
+    "size": 2502501
+  },
+  {
+    "path": "audio/understanding-numbers.mp3",
+    "sha256": "a2bd02dffa393b597b436e4ef0666229b4668fc191c6fd5fce99818c2cf1f22b",
+    "size": 1089255
+  },
+  {
+    "path": "audio/verb-phrases-1.mp3",
+    "sha256": "ad38e28009b01e8f2db068987a9b5b7dfecc4d1245fe229572a55f793e64bb43",
+    "size": 1538957
+  },
+  {
+    "path": "audio/verb-phrases-2.mp3",
+    "sha256": "7060355386cbc21b2e7548e6e5c39cfcb8e87fcb60d16976030d05fbff71dead",
+    "size": 1715336
+  },
+  {
+    "path": "audio/verb-phrases-3.mp3",
+    "sha256": "8510e512f1c9f8e2c5143fc3d7bd2bdf1df40451456722893324a0382005e4a7",
+    "size": 1987010
+  },
+  {
+    "path": "audio/was-were.mp3",
+    "sha256": "cf0ddc862e3c5cea00acb4df68b073a550e950594994bee434819443c899d648",
+    "size": 2413636
+  },
+  {
+    "path": "audio/weather-1.mp3",
+    "sha256": "bd425a95616041fa349be15f814912a7048b505c33916156a4853550622af455",
+    "size": 2003306
+  },
+  {
+    "path": "audio/weather-2.mp3",
+    "sha256": "73a371c944d0f6aaf15456361ddfd3e6b6c4fca4a1bda0ea2b98956f51bdf2d8",
+    "size": 1874993
+  },
+  {
+    "path": "brand/celia-logo.png",
+    "sha256": "66daca54ebe1d2a44e30b804c2ab5300c77e5bffe8cfdad121af045fbb2f1ab5",
+    "size": 215308
+  },
+  {
+    "path": "video/a2-1b-personality.mp4",
+    "sha256": "20c616179d05e61ca6acfcd47399bdf931741c1dfc7dcf7bdcc578d609b510c2",
+    "size": 7268139
+  }
+]
